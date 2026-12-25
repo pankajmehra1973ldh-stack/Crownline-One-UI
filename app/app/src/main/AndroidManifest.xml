@@ -9,7 +9,7 @@
 <application
     android:label="Crownline One UI"
     android:theme="@android:style/Theme.Material.NoActionBar"
-    android:banner="@drawable/tv_banner">
+    
 
     <activity
         android:name=".MainActivity"
