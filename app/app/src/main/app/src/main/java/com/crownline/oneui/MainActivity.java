@@ -46,7 +46,7 @@ protected void onCreate(Bundle savedInstanceState) {
     root.setOrientation(LinearLayout.VERTICAL);
     root.setPadding(55, 45, 55, 35);
     root.setGravity(Gravity.CENTER_VERTICAL);
-    root.setBackgroundColor(Color.rgb(12, 23, 42));
+    root.setBackgroundResource(R.drawable.background);
 
     clock = new TextView(this);
     clock.setTextColor(Color.WHITE);
