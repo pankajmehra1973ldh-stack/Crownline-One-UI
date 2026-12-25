@@ -8,7 +8,7 @@
 
 <application
     android:label="Crownline One UI"
-    android:theme="@android:style/Theme.Material.NoActionBar"
+    android:theme="@android:style/Theme.Material.NoActionBar">
     
 
     <activity
