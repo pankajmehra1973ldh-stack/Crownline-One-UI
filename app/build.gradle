@@ -4,7 +4,7 @@ id 'com.android.application'
 
 android {
 namespace 'com.crownline.oneui'
-compileSdk 35
+compileSdk 34
 
 defaultConfig {
     applicationId 'com.crownline.oneui'
